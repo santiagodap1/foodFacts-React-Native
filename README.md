@@ -2,6 +2,27 @@
 
 A feature-based React Native app with Clean Architecture that browses Open Food Facts data. Built with Expo, React Navigation, and React Query.
 
+## 📸 Screenshots
+
+- Home
+
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/82c37aed-4274-47a4-8473-7d3fd35739af" />
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/fdb70b79-af93-4bda-b56f-a0f65b9a56b9" />
+
+
+
+- Details
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/d01e7f81-6975-4f2f-b34b-66f06faaff46" />
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/05f00c62-9e5e-46fd-93d0-e99e0ecdbdf3" />
+
+
+
+- Compare
+<img height="400" alt="image" src="https://github.com/user-attachments/assets/cfddbf4b-626b-4a15-9809-bf0051bd71ea" />
+
+
+
+
 ## Features
 - Product search with debounced queries against Open Food Facts.
 - Advanced filters and sorting: Nutri-Score (A–E), brand/category text filters, diet (vegan/vegetarian), sort by relevance/name/Nutri-Score.
